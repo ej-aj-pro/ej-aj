@@ -19,7 +19,7 @@
   teme: [ai, kibernetska-varnost]
   viri:
     - https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: eic-women-techeu-2
   naslov: 'Women TechEU 2: podpora startupom, ki jih vodijo ženske'
@@ -34,7 +34,7 @@
   teme: [startup, raziskave]
   viri:
     - https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48106227
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: sps-v2
   naslov: 'Vavčer za patente, modele in znamke (V2)'
@@ -48,7 +48,7 @@
   teme: [intelektualna-lastnina]
   viri:
     - https://www.podjetniskisklad.si/v2-vavcer-za-patente-modele-znamke/
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: sps-v6
   naslov: 'Vavčer za pripravo prijave na Obzorje Evropa (V6)'
@@ -62,7 +62,7 @@
   teme: [raziskave]
   viri:
     - https://www.podjetniskisklad.si/v6-vavcer-za-sofinanciranje-priprave-projektnih-predlogov-na-razpise-drugega-stebra-okvirnega-programa-eu-obzorje-evropa/
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: sps-v7
   naslov: 'Vavčer za pripravo prijave na EIC (V7)'
@@ -76,7 +76,7 @@
   teme: [startup, raziskave]
   viri:
     - https://www.podjetniskisklad.si/v7-vavcer-za-sofinanciranje-priprave-projektnih-predlogov-na-razpise-podprogramov-evropskega-sveta-za-inovacije-eic-v-okviru-programa-obzorje-evropa/
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: sps-v9
   naslov: 'Vavčer za prototipiranje (V9)'
@@ -90,7 +90,7 @@
   teme: [startup, raziskave]
   viri:
     - https://www.podjetniskisklad.si/v9-vavcer-za-prototipiranje/
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: eic-accelerator-2027
   naslov: 'EIC Accelerator 2027: kratka prijava'
@@ -106,7 +106,7 @@
   viri:
     - https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2027-ACCELERATOR-01
     - https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: aris-step-zahod
   naslov: 'STEP Zahod: razvoj in proizvodnja strateških tehnologij'
@@ -121,7 +121,7 @@
   teme: [digitalizacija, raziskave]
   viri:
     - https://www.aris-rs.si/objave/razpisi/javni-razpis-step-zahod-spodbude-za-razvoj-in-proizvodnjo-strateskih-tehnologij-za-evropo-2026-11-13
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: horizon-apply-ai-booster
   naslov: 'Obzorje Evropa, Apply AI: inovacije z AI v prednostnih sektorjih'
@@ -135,7 +135,23 @@
   teme: [ai, raziskave, zdravje]
   viri:
     - https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DIGITAL-EMERGING-04
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
+
+- id: mgds-les-poslovni-modeli
+  naslov: 'Krožni in digitalni poslovni modeli v lesnopredelovalnih podjetjih (Les KG, poslovni modeli)'
+  razpisovalec: Ministrstvo za gospodarstvo, delo in šport, sofinancira EU iz Evropskega sklada za regionalni razvoj (ESRR)
+  raven: slovenija
+  stanje: odprt
+  za_koga: 'Samo lesnopredelovalna podjetja (gospodarske družbe, samostojni podjetniki in zadruge) z registrirano dejavnostjo po SKD 2025 v oddelku C16 (proizvodnja lesa ter lesenih in plutovinastih izdelkov, razen pohištva, brez 16.26) ali C31 (proizvodnja pohištva). Na isti rok se lahko prijavite le na en sklop.'
+  kaj: 'Sklop I sofinancira pripravo strategije za trajnostno, krožno in digitalno preobrazbo poslovanja. Pripravi jo strokovnjak, ki ga podjetje izbere s seznama ministrstva. Sklop II sofinancira nova opredmetena in neopredmetena osnovna sredstva ter gradnjo za izvedbo te strategije. Na Sklop II se lahko prijavi podjetje, ki je uspešno izvedlo Sklop I, ali podjetje z že pripravljeno strategijo, ki po vsebini ustreza strategiji iz Sklopa I.'
+  znesek: 'skupaj do 15.720.000 EUR; Sklop I do 24.286,95 EUR na podjetje (75 % pavšalnega zneska 32.382,60 EUR), Sklop II od 200.000 do 3.000.000 EUR, do 50 % upravičenih stroškov (odstotek je odvisen od velikosti podjetja in lokacije)'
+  rok: 2027-02-01
+  rok_opis: 'prvi rok za Sklop I (do 23.59), nato 1. 7. 2027; roki za Sklop II so 1. 3. 2027, 1. 12. 2027 in 1. 5. 2028'
+  teme: [digitalizacija]
+  viri:
+    - https://www.gov.si/zbirke/javne-objave/dodaj-javna-objava-261203091936/
+    - https://www.gov.si/assets/ministrstva/MGDS/Dokumenti/7_DL/JR-Poslovni-modeli/Razpis-objava/Javni_razpis_Poslovni_modeli.pdf
+  preverjeno: 2026-12-07
 
 # Napovedani
 
@@ -152,7 +168,7 @@
   teme: [kibernetska-varnost, digitalizacija]
   viri:
     - https://www.podjetniskisklad.si/javni-razpisi-pozivi-programi/plan-objav-razpisov-in-pozivov/
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: aris-ai-aplikativni
   naslov: 'Aplikativni projekti manjših vrednosti na področju umetne inteligence'
@@ -168,7 +184,7 @@
   viri:
     - https://www.aris-rs.si/objave/razpisi/podpora-aplikativnim-projektom-manjsih-vrednosti-na-podrocju-umetne-inteligence-2026-12-31
     - https://www.aris-rs.si/objave/nacrtovani-razpisi
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: aris-rri-2026-2
   naslov: 'Spodbude za raziskovalno razvojne projekte, drugi krog (JR RRI 2026/2)'
@@ -185,7 +201,7 @@
     - https://www.aris-rs.si/objave/razpisi/jr-rri-2026-2-2026-12-31
     - https://www.aris-rs.si/objave/nacrtovani-razpisi
     - https://www.aris-rs.si/objave/razpisi/javni-razpis-spodbude-za-raziskovalno-razvojne-projekte-2026-1-jr-rri-2026-1-2026-03-03
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: aris-eureka
   naslov: 'Eureka 2027 do 2031'
@@ -201,7 +217,7 @@
   viri:
     - https://www.aris-rs.si/objave/razpisi/javni-razpis-eureka-2027-2031-2026-12-31
     - https://www.aris-rs.si/objave/nacrtovani-razpisi
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: eic-pre-accelerator-widening
   naslov: 'EIC Pre-accelerator za države Widening'
@@ -218,7 +234,7 @@
     - https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-01-WIDENING-01
     - https://rea.ec.europa.eu/news/bridging-innovation-gaps-horizon-europe-boosting-ri-emerging-regions-2026-03-18_en
     - https://eic.ec.europa.eu/eic-funding-opportunities/eic-pre-accelerator_en
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: eurostars-12
   naslov: 'Eurostars, 12. razpis: mednarodni razvojni projekti, ki jih vodi MSP'
@@ -233,7 +249,7 @@
   teme: [raziskave]
   viri:
     - https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/44087099
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: aris-ai-inovacijski-projekti
   naslov: 'Podpora inovacijskim projektom s področja umetne inteligence'
@@ -250,7 +266,7 @@
     - https://www.aris-rs.si/objave/razpisi/podpora-inovacijskim-projektom-s-podrocja-umetne-inteligence-2026-12-31
     - https://www.gov.si/assets/ministrstva/MNZJU/MDP/DDD/DDD-dokumenti/Program-ukrepov-spodbujanja-podjetnistva-MDP/Dopolnjen_program_ukrepov_MDP-V9_050126.pdf
     - https://www.aris-rs.si/uploads/sl/finan/inc/PDFN2026_ARIS.pdf
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: slaif
   naslov: 'SLAIF, slovenska tovarna umetne inteligence'
@@ -320,7 +336,7 @@
     - https://www.eurohpc-ju.europa.eu/ai-factories/ai-factories-access-modes_en
     - https://www.eurohpc-ju.europa.eu/playground-access-ai-factories_en
     - https://www.eurohpc-ju.europa.eu/large-scale-access-ai-factories_en
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: sling-vega
   naslov: 'Pilotni dostop za gospodarstvo do superračunalnika Vega'
@@ -352,7 +368,7 @@
   teme: [ai, startup, raziskave]
   viri:
     - https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-ACCELERATOR-01
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: eic-pathfinder-deeprap
   naslov: 'EIC Pathfinder: zaupanja vredni kognitivni AI sistemi (DeepRAP)'
@@ -366,7 +382,7 @@
   teme: [ai, raziskave]
   viri:
     - https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-PATHFINDERCHALLENGES-01-03
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: aris-trl-5-8
   naslov: 'Spodbude za razvojne projekte TRL 5 do 8 (Vlaganja R&I TRL 5-8)'
@@ -380,7 +396,7 @@
   teme: [raziskave]
   viri:
     - https://www.aris-rs.si/objave/razpisi/javni-razpis-spodbude-za-razvojne-projekte-trl-5-8-2026-08-24
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: aris-vavcerji-2026
   naslov: 'Inovacijski vavčerji 2026'
@@ -395,7 +411,7 @@
   teme: [raziskave, digitalizacija]
   viri:
     - https://www.aris-rs.si/objave/razpisi/javni-razpis-inovacijski-vavcerji-2026-kratica-javnega-poziva-jr-vavcerji-2026-05-12
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
 
 - id: sps-p2-2026
   naslov: 'Spodbude za zagon inovativnih podjetij (P2 2026)'
@@ -409,4 +425,4 @@
   teme: [startup]
   viri:
     - https://www.gov.si/zbirke/javne-objave/javni-razpis-spodbude-za-zagon-inovativnih-podjetij-v-letu-2026/
-  preverjeno: 2026-11-23
+  preverjeno: 2026-12-07
