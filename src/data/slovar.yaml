@@ -598,6 +598,16 @@
     gesel ali produkcijske baze podatkov.
   glej: [agent, varovala, vrivanje-navodil]
 
+- id: postkvantna-kriptografija
+  izraz: Postkvantna kriptografija
+  angl: Post-quantum cryptography
+  razlaga: >-
+    Načini šifriranja, ki naj bi ostali varni tudi pred zmogljivimi kvantnimi računalniki.
+    Današnje šifriranje z javnim ključem (izmenjava ključev, digitalni podpisi) temelji na
+    matematičnih problemih, ki bi jih dovolj zmogljiv kvantni računalnik lahko rešil, zato podjetja in države postopno prehajajo na
+    nove algoritme. Prehod pomeni zamenjavo šifriranja v programih, strežnikih in napravah.
+  glej: [zasebnost-podatkov]
+
 - id: evalvacija
   izraz: Evalvacija (eval)
   angl: Evaluation, eval
