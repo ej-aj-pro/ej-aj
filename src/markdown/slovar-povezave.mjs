@@ -57,6 +57,7 @@ const PHRASES = {
   'vrivanje-navodil': ['vrivanje navodil', 'prompt injection'],
   api: ['API'],
   peskovnik: ['peskovnik', 'sandbox'],
+  'postkvantna-kriptografija': ['postkvantna kriptografija', 'postkvantne kriptografije', 'postkvantni kriptografiji', 'postkvantno kriptografijo', 'post-quantum cryptography'],
   'digitalni-dvojcek': ['digitalni dvojček', 'digitalni dvojčki', 'digitalnega dvojčka', 'digitalnem dvojčku', 'digitalnih dvojčkov', 'digitalnih dvojčkih', 'digital twin'],
   'casovna-vrsta': ['časovna vrsta', 'časovne vrste', 'časovnih vrst', 'časovnim vrstam', 'časovnih vrstah', 'time series'],
   'algoritmicno-upravljanje': ['algoritmično upravljanje', 'algoritmičnega upravljanja', 'algoritmičnemu upravljanju', 'algoritmičnem upravljanju', 'algoritmičnim upravljanjem', 'algorithmic management'],
